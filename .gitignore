@@ -1,0 +1,25 @@
+# Trained model weights
+saved_models/
+*.pth
+*.model
+
+# Experiment outputs (checkpoints, logs, stylized images, status)
+runs/
+logs/
+checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
